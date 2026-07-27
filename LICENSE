@@ -1,0 +1,79 @@
+NomadCanvas License
+Copyright (c) 2026 NomadCatapult. All rights reserved.
+
+SPDX-License-Identifier: LicenseRef-NomadCanvas
+
+------------------------------------------------------------------------
+Plain-language summary (non-binding — the legal terms below control)
+------------------------------------------------------------------------
+EN  You may use NomadCanvas for anything, including commercial work, free
+    of charge. You may freely share the official installers. You may NOT
+    sell it or charge money for it, and you may NOT distribute a modified
+    copy. The source code is not part of this distribution.
+
+RU  NomadCanvas можно использовать для чего угодно, включая коммерческую
+    работу, бесплатно. Официальные установщики можно свободно
+    распространять. НЕЛЬЗЯ продавать его или брать за него деньги и НЕЛЬЗЯ
+    распространять изменённую копию. Исходный код в поставку не входит.
+------------------------------------------------------------------------
+
+1. DEFINITIONS
+   "Software" means the NomadCanvas application, in binary/installer form,
+   together with its bundled assets and documentation, as distributed by
+   the copyright holder. "You" means the individual or entity exercising
+   the permissions granted below.
+
+2. GRANT OF LICENSE
+   Subject to the terms below, the copyright holder grants You a
+   worldwide, royalty-free, non-exclusive license to:
+   (a) install and use the Software for any purpose, including commercial
+       and non-commercial use, on any number of devices;
+   (b) reproduce and redistribute the Software, provided every copy is (i)
+       the complete, unmodified official distribution, (ii) provided free
+       of charge, and (iii) accompanied by this license and all original
+       copyright and attribution notices;
+   (c) modify the Software for Your own personal or internal use only.
+
+3. RESTRICTIONS
+   You may NOT:
+   (a) sell, resell, rent, lease, sublicense, or otherwise charge any fee
+       for the Software or for access to it, whether standalone or bundled
+       into another paid product or service;
+   (b) distribute the Software, in whole or in part, for a fee or other
+       commercial consideration;
+   (c) distribute any modified version of the Software, or make a modified
+       version available to any third party;
+   (d) remove, alter, or obscure any copyright, trademark, or other
+       proprietary notice.
+
+   Using the Software as a tool to create your own works (which You may
+   then use or sell) is "use" under Section 2(a) and is expressly allowed;
+   only selling or redistributing the Software itself is restricted.
+
+4. RESERVATION OF RIGHTS
+   The Software is licensed, not sold. All rights not expressly granted
+   above are reserved by the copyright holder. No rights are granted to
+   the Software's source code, which is not published or provided under
+   this license.
+
+5. THIRD-PARTY COMPONENTS
+   The Software includes third-party components (for example FFmpeg and
+   other libraries) that are licensed under their own terms. Those terms
+   govern the respective components and are not superseded by this
+   license. See the in-application "Licenses & Acknowledgements" screen
+   for details.
+
+6. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+   OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
+
+7. LIMITATION OF LIABILITY
+   IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM,
+   DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR
+   OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR
+   THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+8. TERMINATION
+   This license terminates automatically if You breach any of its terms.
+   Upon termination You must stop using and distributing the Software.
